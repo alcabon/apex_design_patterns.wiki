@@ -26,7 +26,7 @@ Welcome to the apex_design_patterns wiki!
 
 * [Strategy pattern](https://github.com/alcabon/apex_design_patterns/wiki/Strategy-Pattern)
 * [Chain of responsibility pattern](https://github.com/alcabon/apex_design_patterns/wiki/Chain-of-Responsibility-Pattern)
-* Observer pattern
+* [Observer pattern](https://github.com/alcabon/apex_design_patterns/wiki/Observer-Pattern)
 * Command/Action pattern
 * Iterator pattern
 * Interpreter pattern
