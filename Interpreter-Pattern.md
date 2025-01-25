@@ -84,7 +84,9 @@ public class InterpreterDemo {
 }
 ```
 
-This implementation demonstrates a simple arithmetic expression interpreter. The Interpreter pattern is useful in Apex for scenarios such as:
+This implementation demonstrates a simple arithmetic expression interpreter. 
+
+The Interpreter pattern is useful in Apex for scenarios such as:
 
 * Creating domain-specific languages for business rules.
 * Parsing and evaluating complex query strings.
