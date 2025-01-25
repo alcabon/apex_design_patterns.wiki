@@ -34,7 +34,7 @@ Welcome to the apex_design_patterns wiki!
 * [Mediator pattern](https://github.com/alcabon/apex_design_patterns/wiki/Mediator-pattern)
 * [Template method pattern](https://github.com/alcabon/apex_design_patterns/wiki/Template-Method-Pattern)
 * [Memento pattern](https://github.com/alcabon/apex_design_patterns/wiki/Memento-Pattern)
-* Visitor pattern
+* [Visitor pattern](https://github.com/alcabon/apex_design_patterns/wiki/Visitor-Pattern)
 * Null object pattern
 
 
