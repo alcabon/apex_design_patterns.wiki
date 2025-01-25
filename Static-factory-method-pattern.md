@@ -1,34 +1,53 @@
 # Static Factory Method pattern
 
-The Static Factory Method pattern is a creational design pattern commonly used in Apex to encapsulate object creation. 
+The Static Factory Method pattern in Apex is a creational design pattern that uses a static method to create and return instances of a class. This pattern provides an alternative to constructors for object creation, offering more flexibility and control over the instantiation process.
 
-## Here are the key aspects of this pattern in Apex:
-* Encapsulation: It hides the complexity of object creation behind a static method[1](https://stackoverflow.com/questions/929021/what-are-static-factory-methods).
-* Constructor control: The pattern uses private constructors, preventing direct instantiation of the class[1](https://stackoverflow.com/questions/929021/what-are-static-factory-methods).
-* Method naming: The static method, typically named "create" or "getInstance", returns an instance of the class[1](https://stackoverflow.com/questions/929021/what-are-static-factory-methods).
-* Flexibility: It allows for returning different subtypes or implementations of an interface without changing the public API[1](https://stackoverflow.com/questions/929021/what-are-static-factory-methods)[4](https://technogeeksfdc.com/2023/02/13/factory-design-pattern-a-powerful-pattern-to-implement/).
-* Conditional creation: Static factory methods can implement logic to determine which type of object to create based on parameters or conditions[3](https://www.packtpub.com/en-us/learning/how-to-tutorials/factory-method-pattern).
+## Key Concepts
 
-## Example implementation in Apex:
+* Static method: A class method that creates and returns an instance of the class.
+* Encapsulation: The object creation logic is encapsulated within the static method.
+* Flexibility: Allows for returning different subtypes or implementations based on parameters.
+
+## Implementation Example
+
+Here's an example of the Static Factory Method pattern in Apex:
+
+## Implementation Example
+
+Here's an example of the Static Factory Method pattern in Apex:
 
 ```apex
-public class ShapeFactory {
-    public static IShape getShape(String shapeType) {
-        if (shapeType == 'CIRCLE') {
-            return new Circle();
-        } else if (shapeType == 'SQUARE') {
-            return new Square();
-        }
-        return null;
+public class Shape {
+    private String type;
+    
+    private Shape(String type) {
+        this.type = type;
+    }
+    
+    public static Shape createCircle() {
+        return new Shape('Circle');
+    }
+    
+    public static Shape createSquare() {
+        return new Shape('Square');
+    }
+    
+    public void draw() {
+        System.debug('Drawing a ' + type);
     }
 }
 ```
 
-## Benefits in Apex development:
-* Improved code organization and maintainability[2](https://www.sfdcblogs.com/post/factory-design-pattern-in-apex)[4](https://technogeeksfdc.com/2023/02/13/factory-design-pattern-a-powerful-pattern-to-implement/).
-* Ability to return cached instances, useful for implementing patterns like Singleton[1](https://stackoverflow.com/questions/929021/what-are-static-factory-methods).
-* Flexibility to change the returned type without affecting client code[4](https://technogeeksfdc.com/2023/02/13/factory-design-pattern-a-powerful-pattern-to-implement/).
-* Supports conditional object creation based on input parameters[3](https://www.packtpub.com/en-us/learning/how-to-tutorials/factory-method-pattern).
+Usage:
 
-By using the Static Factory Method pattern, Apex developers can create more modular, maintainable, and extensible code, particularly useful in complex Salesforce implementations[2](https://www.sfdcblogs.com/post/factory-design-pattern-in-apex)[4](https://technogeeksfdc.com/2023/02/13/factory-design-pattern-a-powerful-pattern-to-implement/).
-`
+```apex
+Shape circle = Shape.createCircle();
+circle.draw(); // Outputs: Drawing a Circle
+```
+
+## Benefits
+* Provides meaningful names for different ways of creating objects.
+* Can return an instance of any subtype of the return type.
+* Allows for caching and reusing instances, improving performance.
+* Offers flexibility to change the class of the created object without affecting client code.
+The Static Factory Method pattern is particularly useful in Apex when dealing with complex object creation, especially when you need to create different variations of objects or when you want to control the instantiation process more precisely[1](https://www.sfdcblogs.com/post/factory-design-pattern-in-apex)[2](https://stackoverflow.com/questions/929021/what-are-static-factory-methods)
