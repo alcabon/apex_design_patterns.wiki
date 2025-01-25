@@ -24,7 +24,7 @@ Welcome to the apex_design_patterns wiki!
 
 ## Behavioral Design Patterns
 
-* Strategy pattern
+* [Strategy pattern](https://github.com/alcabon/apex_design_patterns/wiki/Strategy-Pattern)
 
 
 
