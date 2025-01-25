@@ -1,4 +1,4 @@
-##Proxy Pattern 
+#Proxy Pattern 
 
 The Proxy pattern is a structural design pattern that provides a surrogate or placeholder for another object to control access to it. In Apex, this pattern is particularly useful for optimizing resource usage, implementing access control, and adding functionality without modifying the original object.
 
