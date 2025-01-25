@@ -13,7 +13,16 @@ The Factory Pattern in Apex is a creational design pattern that provides an inte
 
 Here's a simplified example of the Factory Pattern in Apex:
 
-`public interface IShape {
+`
+
+Usage
+
+`
+IShape circle = ShapeFactory.getShape('CIRCLE');
+circle.draw(); // Outputs: Drawing a circle
+
+`
+public interface IShape {
     void draw();
 }
 
