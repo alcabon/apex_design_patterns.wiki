@@ -18,7 +18,7 @@ Welcome to the apex_design_patterns wiki!
 * [Facade pattern](https://github.com/alcabon/apex_design_patterns/wiki/Facade-Pattern)
 * [Bridge pattern](https://github.com/alcabon/apex_design_patterns/wiki/Bridge-Pattern)
 * [Adapter pattern](https://github.com/alcabon/apex_design_patterns/wiki/Adapter-Pattern)
-* Proxy pattern
+* [Proxy pattern](https://github.com/alcabon/apex_design_patterns/wiki/Proxy-Pattern)
 * Decorator pattern
 * Flyweight pattern
 
