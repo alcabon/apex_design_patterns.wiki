@@ -12,6 +12,18 @@ Welcome to the apex_design_patterns wiki!
 * Prototype pattern
 * Object pool pattern
 
+## Structural Design Patterns
+
+* Composite pattern
+* Facade pattern
+* Bridge pattern
+* Strategy pattern
+* Adapter pattern
+* Proxy pattern
+* Decorator pattern
+* Flyweight pattern
+
+
 
 
 
