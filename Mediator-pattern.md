@@ -84,7 +84,8 @@ public class MediatorDemo {
 }
 ```
 
-This implementation demonstrates a chat room scenario where users can send messages to each other through a mediator (the chat room). The Mediator pattern is beneficial in Apex for:
+This implementation demonstrates a chat room scenario where users can send messages to each other through a mediator (the chat room). 
+The Mediator pattern is beneficial in Apex for:
 
 * Reducing dependencies between objects in complex Salesforce applications.
 * Centralizing control over object interactions.
