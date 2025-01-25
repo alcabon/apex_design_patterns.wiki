@@ -110,4 +110,5 @@ This pattern is beneficial in Apex for:
 * Enforcing consistency among products.
 * Supporting multiple product families with a single interface.
 * Implementing a flexible and extensible UI framework in Salesforce.
+
 The Abstract Factory pattern enhances modularity and makes it easier to introduce new product families without modifying existing code, which is particularly valuable in complex Salesforce implementations[1](https://www.sfdcblogs.com/post/factory-design-pattern-in-apex)[3](https://refactoring.guru/design-patterns/abstract-factory).
