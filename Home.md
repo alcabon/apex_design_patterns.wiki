@@ -1,7 +1,8 @@
 Welcome to the apex_design_patterns wiki!
 
+# Design Patterns
 
-# Design Patterns for Creating Objects
+## Design Patterns for Creating Objects
 
 * Factory pattern
 * Abstract factory pattern
