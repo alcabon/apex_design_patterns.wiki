@@ -4,13 +4,13 @@ Welcome to the apex_design_patterns wiki!
 
 ## Design Patterns for Creating Objects
 
-* Factory pattern
+* [Factory pattern](https://github.com/alcabon/apex_design_patterns/wiki/Factory-Pattern)
 * [Abstract Factory Pattern](https://github.com/alcabon/apex_design_patterns/wiki/Abstract-Factory-Pattern)
-* Static factory method pattern
-* Builder pattern
-* Singleton pattern
-* Prototype pattern
-* Object pool pattern
+* [Static factory method pattern](https://github.com/alcabon/apex_design_patterns/wiki/Static-Factory-Pattern)
+* [Builder pattern](https://github.com/alcabon/apex_design_patterns/wiki/Builder-Pattern)
+* [Singleton pattern](https://github.com/alcabon/apex_design_patterns/wiki/Singleton-Pattern)
+* [Prototype pattern](https://github.com/alcabon/apex_design_patterns/wiki/Prototype-Pattern)
+* [Object pool pattern](https://github.com/alcabon/apex_design_patterns/wiki/Object-Pool-Pattern)
 
 ## Structural Design Patterns
 
