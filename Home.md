@@ -26,6 +26,18 @@ Welcome to the apex_design_patterns wiki!
 
 * [Strategy pattern](https://github.com/alcabon/apex_design_patterns/wiki/Strategy-Pattern)
 
+* Chain of responsibility pattern
+* Observer pattern
+* Command/Action pattern
+* Iterator pattern
+* Interpreter pattern
+* State pattern
+* Mediator pattern
+* Template method pattern
+* Memento pattern
+* Visitor pattern
+* Null object pattern
+
 
 
 
