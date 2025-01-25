@@ -20,7 +20,7 @@ Welcome to the apex_design_patterns wiki!
 * [Adapter pattern](https://github.com/alcabon/apex_design_patterns/wiki/Adapter-Pattern)
 * [Proxy pattern](https://github.com/alcabon/apex_design_patterns/wiki/Proxy-Pattern)
 * [Decorator pattern](https://github.com/alcabon/apex_design_patterns/wiki/Decorator-Pattern)
-* Flyweight pattern
+* [Flyweight pattern](https://github.com/alcabon/apex_design_patterns/wiki/Flyweight-Pattern)
 
 ## Behavioral Design Patterns
 
