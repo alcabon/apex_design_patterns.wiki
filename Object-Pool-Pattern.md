@@ -1,4 +1,4 @@
-# Object pool Pattern
+# Object Pool Pattern
 
 The Object Pool pattern is a creational design pattern that manages a pool of reusable objects to minimize the overhead of creating and destroying objects. This pattern is particularly useful in Apex when dealing with expensive object creation or when working within Salesforce's governor limits.
 
