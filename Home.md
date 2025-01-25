@@ -25,8 +25,7 @@ Welcome to the apex_design_patterns wiki!
 ## Behavioral Design Patterns
 
 * [Strategy pattern](https://github.com/alcabon/apex_design_patterns/wiki/Strategy-Pattern)
-
-* Chain of responsibility pattern
+* [Chain of responsibility pattern](https://github.com/alcabon/apex_design_patterns/wiki/Chain-of-Responsibility-Pattern)
 * Observer pattern
 * Command/Action pattern
 * Iterator pattern
