@@ -6,7 +6,7 @@ Welcome to the apex_design_patterns wiki!
 
 * [Factory pattern](https://github.com/alcabon/apex_design_patterns/wiki/Factory-Pattern)
 * [Abstract Factory Pattern](https://github.com/alcabon/apex_design_patterns/wiki/Abstract-Factory-Pattern)
-* [Static factory method pattern](https://github.com/alcabon/apex_design_patterns/wiki/Static-Factory-Pattern)
+* [Static factory method pattern](https://github.com/alcabon/apex_design_patterns/wiki/Static-factory-method-pattern)
 * [Builder pattern](https://github.com/alcabon/apex_design_patterns/wiki/Builder-Pattern)
 * [Singleton pattern](https://github.com/alcabon/apex_design_patterns/wiki/Singleton-Pattern)
 * [Prototype pattern](https://github.com/alcabon/apex_design_patterns/wiki/Prototype-Pattern)
