@@ -91,6 +91,7 @@ public class Application {
         checkbox.render();
     }
 }
+```
 
 Usage:
 
