@@ -29,7 +29,7 @@ Welcome to the apex_design_patterns wiki!
 * [Observer pattern](https://github.com/alcabon/apex_design_patterns/wiki/Observer-Pattern)
 * [Command/Action pattern](https://github.com/alcabon/apex_design_patterns/wiki/Command-Pattern)
 * [Iterator pattern](https://github.com/alcabon/apex_design_patterns/wiki/Iterator-Pattern)
-* Interpreter pattern
+* [Interpreter pattern](https://github.com/alcabon/apex_design_patterns/wiki/Interpreter-Pattern)
 * State pattern
 * Mediator pattern
 * Template method pattern
