@@ -30,7 +30,7 @@ Welcome to the apex_design_patterns wiki!
 * [Command/Action pattern](https://github.com/alcabon/apex_design_patterns/wiki/Command-Pattern)
 * [Iterator pattern](https://github.com/alcabon/apex_design_patterns/wiki/Iterator-Pattern)
 * [Interpreter pattern](https://github.com/alcabon/apex_design_patterns/wiki/Interpreter-Pattern)
-* State pattern
+* [State pattern](https://github.com/alcabon/apex_design_patterns/wiki/State-Pattern)
 * Mediator pattern
 * Template method pattern
 * Memento pattern
