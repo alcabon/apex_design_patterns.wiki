@@ -31,7 +31,7 @@ Welcome to the apex_design_patterns wiki!
 * [Iterator pattern](https://github.com/alcabon/apex_design_patterns/wiki/Iterator-Pattern)
 * [Interpreter pattern](https://github.com/alcabon/apex_design_patterns/wiki/Interpreter-Pattern)
 * [State pattern](https://github.com/alcabon/apex_design_patterns/wiki/State-Pattern)
-* Mediator pattern
+* [Mediator pattern](https://github.com/alcabon/apex_design_patterns/wiki/Mediator-pattern)
 * Template method pattern
 * Memento pattern
 * Visitor pattern
