@@ -17,11 +17,14 @@ Welcome to the apex_design_patterns wiki!
 * [Composite pattern](https://github.com/alcabon/apex_design_patterns/wiki/Composite-Pattern)
 * [Facade pattern](https://github.com/alcabon/apex_design_patterns/wiki/Facade-Pattern)
 * [Bridge pattern](https://github.com/alcabon/apex_design_patterns/wiki/Bridge-Pattern)
-* Strategy pattern
 * Adapter pattern
 * Proxy pattern
 * Decorator pattern
 * Flyweight pattern
+
+## Behavioral Design Patterns
+
+* Strategy pattern
 
 
 
