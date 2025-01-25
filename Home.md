@@ -15,7 +15,7 @@ Welcome to the apex_design_patterns wiki!
 ## Structural Design Patterns
 
 * [Composite pattern](https://github.com/alcabon/apex_design_patterns/wiki/Composite-Pattern)
-* Facade pattern
+* [Facade pattern](https://github.com/alcabon/apex_design_patterns/wiki/Facade-Pattern)
 * Bridge pattern
 * Strategy pattern
 * Adapter pattern
