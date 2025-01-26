@@ -14,7 +14,7 @@ Primary DI Implementation Patterns
 * Provides maximum decoupling between components
 * Enables dynamic dependency management
 ## Related Design Patterns Utilizing DI
-*** Factory Pattern:** Creates objects with injected dependencies
+* ** Factory Pattern:** Creates objects with injected dependencies
 * **Strategy Pattern:** Allows runtime dependency switching
 * **Decorator Pattern:** Dynamically adds behaviors through injected components
 * **Service Locator Pattern:** Manages dependency resolution and injection
