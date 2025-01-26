@@ -2,6 +2,7 @@ Welcome to the apex_design_patterns wiki!
 
 1. [Open-Closed Principle](https://github.com/alcabon/apex_design_patterns/wiki/Design-Patterns-that-Improve-Open%E2%80%90Closed-Principle)
 1. [Dependency Injection Design Patterns](https://github.com/alcabon/apex_design_patterns/wiki/Dependency-Injection-Design-Patterns)
+1. [UML class diagram relationships](https://github.com/alcabon/apex_design_patterns/wiki/UML-class-diagram-relationships)
 
 # Design Patterns
 
