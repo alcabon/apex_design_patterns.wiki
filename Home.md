@@ -1,5 +1,7 @@
 Welcome to the apex_design_patterns wiki!
 
+[Open-Closed Principle](https://github.com/alcabon/apex_design_patterns/wiki/Design-Patterns-that-Improve-Open%E2%80%90Closed-Principle)
+
 # Design Patterns
 
 ## Design Patterns for Creating Objects
