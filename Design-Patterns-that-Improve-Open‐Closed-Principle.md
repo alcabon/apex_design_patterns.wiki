@@ -13,7 +13,8 @@ Several design patterns help implement the Open-Closed Principle (OCP) by enabli
 * Adds new behaviors to objects dynamically
 * Extends functionality without modifying original classes
 * Supports incremental feature addition
-* Factory Method Pattern
+
+## Factory Method Pattern
 * Creates objects without specifying exact class
 * Supports easy extension of object creation
 * Enables adding new types without changing existing code
