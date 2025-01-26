@@ -121,4 +121,5 @@ classDiagram
     }
     class Room
     House *-- Room
+
 ```
