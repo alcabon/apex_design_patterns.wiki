@@ -72,7 +72,7 @@ The code demonstrates how different UML relationship types can be represented in
 
 ```mermaid
 classDiagram
-    % Inheritance (Generalisation)
+    note "Inheritance (Generalisation)"
     Animal <|-- Dog
     class Animal {
         +int age
@@ -82,7 +82,7 @@ classDiagram
         +makeSound()
     }
 
-    % Implementation (Realisation)
+    note "Implementation (Realisation)"
     Shape <|.. Rectangle
     class Shape {
         <<interface>>
@@ -92,14 +92,14 @@ classDiagram
         +calculateArea() float
     }
 
-    % Dependency
+    note "Dependency"
     class OrderProcessor {
         +processOrder(Order order)
     }
     class Order
     OrderProcessor ..> Order : depends
 
-    % Association
+    note "Association"
     class Student {
         +List<Course> enrolledCourses
     }
@@ -108,14 +108,14 @@ classDiagram
     }
     Student "0..*" -- "0..*" Course
 
-    % Aggregation
+    note "Aggregation"
     class University {
         +List<Department> departments
     }
     class Department
     University o-- Department
 
-    % Composition
+    note "Composition"
     class House {
         +List<Room> rooms
     }
