@@ -67,3 +67,58 @@ public class Room {
 | Association | Object references | Solid line | Solid line | 
 | Aggregation | Loose object collection | Line with open diamond | Solid line | 
 | Composition | Tight object dependency | Line with solid diamond | Solid line | 
+
+The code demonstrates how different UML relationship types can be represented in Apex, showing the structural connections between classes through various implementation techniques.
+
+```mermaid
+classDiagram
+    % Inheritance (Generalisation)
+    Animal <|-- Dog
+    class Animal {
+        +int age
+        +makeSound()
+    }
+    class Dog {
+        +makeSound()
+    }
+
+    % Implementation (Realisation)
+    Shape <|.. Rectangle
+    class Shape {
+        <<interface>>
+        +calculateArea() float
+    }
+    class Rectangle {
+        +calculateArea() float
+    }
+
+    % Dependency
+    class OrderProcessor {
+        +processOrder(Order order)
+    }
+    class Order
+    OrderProcessor ..> Order : depends
+
+    % Association
+    class Student {
+        +List<Course> enrolledCourses
+    }
+    class Course {
+        +List<Student> registeredStudents
+    }
+    Student "0..*" -- "0..*" Course
+
+    % Aggregation
+    class University {
+        +List<Department> departments
+    }
+    class Department
+    University o-- Department
+
+    % Composition
+    class House {
+        +List<Room> rooms
+    }
+    class Room
+    House *-- Room
+```
